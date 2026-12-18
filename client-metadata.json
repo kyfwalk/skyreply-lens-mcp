@@ -1,7 +1,7 @@
 {
   "client_id": "https://kyfwalk.github.io/skyreply-lens-mcp/client-metadata.json",
   "client_name": "SkyReply Lens MCP Review",
-  "redirect_uris": ["io.github.kyfwalk.skyreply-lens-mcp:/oauth/callback"],
+  "redirect_uris": ["http://127.0.0.1:49152/oauth/callback"],
   "grant_types": ["authorization_code"],
   "response_types": ["code"],
   "token_endpoint_auth_method": "none",
